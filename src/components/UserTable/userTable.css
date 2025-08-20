@@ -1,0 +1,77 @@
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-table th {
+  background-color: #e6f0fa;
+  padding: 12px;
+  text-align: left;
+  color: #6c757d;
+  font-weight: normal;
+}
+
+.user-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.user-table tr:last-child td {
+  border-bottom: none;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.action-btn.delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-table th {
+  background-color: #e6f0fa;
+  padding: 12px;
+  text-align: left;
+  color: #6c757d;
+  font-weight: normal;
+}
+
+.user-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.user-table tr:last-child td {
+  border-bottom: none;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.action-btn.delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
